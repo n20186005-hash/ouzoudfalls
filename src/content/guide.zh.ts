@@ -316,7 +316,7 @@ export const zhGuide: Guide = {
       "<a href=\"https://provinceazilal.ma/?lsvr_listing=les-cascades-douzoud\" target=\"_blank\" rel=\"noopener noreferrer\">Province d’Azilal — Ouzoud ↗</a> · <a href=\"https://www.visitmorocco.com/en/travel/azilal/nature\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — Nature in Azilal ↗</a> · <a href=\"https://www.visitmorocco.com/sites/default/files/atoms/files/Nature%20%26%20Adventure%20ENG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — historical nature brochure ↗</a>"
     ]
   },
-  "footer": "独立、非营利旅游及科普信息指南；并非瀑布管理方、政府网站或预订服务。",
+  "footer": "独立旅游及科普信息指南；并非瀑布管理方、政府网站或预订服务。",
   "weatherI18n": {
     "wmo": {
       "0": {

@@ -395,7 +395,7 @@ export const guides: Record<Locale, Guide> = {
       "<a href=\"https://provinceazilal.ma/?lsvr_listing=les-cascades-douzoud\" target=\"_blank\" rel=\"noopener noreferrer\">Province d’Azilal — Ouzoud ↗</a> · <a href=\"https://www.visitmorocco.com/en/travel/azilal/nature\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — Nature in Azilal ↗</a> · <a href=\"https://www.visitmorocco.com/sites/default/files/atoms/files/Nature%20%26%20Adventure%20ENG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — historical nature brochure ↗</a>"
     ]
   },
-  "footer": "دليل مستقل غير ربحي للمعلومات السياحية والعلمية؛ ليس سلطة الشلال أو موقعاً حكومياً أو خدمة حجز.",
+  "footer": "دليل مستقل للمعلومات السياحية والعلمية؛ ليس سلطة الشلال أو موقعاً حكومياً أو خدمة حجز.",
   "weatherI18n": {
     "wmo": {
       "0": {
@@ -830,7 +830,7 @@ export const guides: Record<Locale, Guide> = {
       "<a href=\"https://provinceazilal.ma/?lsvr_listing=les-cascades-douzoud\" target=\"_blank\" rel=\"noopener noreferrer\">Province d’Azilal — Ouzoud ↗</a> · <a href=\"https://www.visitmorocco.com/en/travel/azilal/nature\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — Nature in Azilal ↗</a> · <a href=\"https://www.visitmorocco.com/sites/default/files/atoms/files/Nature%20%26%20Adventure%20ENG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">ONMT — historical nature brochure ↗</a>"
     ]
   },
-  "footer": "Independent nonprofit tourism and educational guide; not the waterfall authority, a government website or a booking service.",
+  "footer": "Independent tourism and educational guide; not the waterfall authority, a government website or a booking service.",
   "weatherI18n": {
     "wmo": {
       "0": {
