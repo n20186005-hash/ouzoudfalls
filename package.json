@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.4.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": "24.21.0",
-    "pnpm": "12.4.0"
+    "pnpm": "12.31.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -18,11 +18,11 @@
     "@astrojs/check": "0.9.10",
     "@astrojs/sitemap": "3.7.4",
     "@tailwindcss/vite": "4.3.3",
-    "astro": "7.3.2",
+    "astro": "7.5.5",
     "tailwindcss": "4.3.3",
     "typescript": "5.9.3"
   },
   "devDependencies": {
-    "wrangler": "4.133.0"
+    "wrangler": "4.176.0"
   }
 }
