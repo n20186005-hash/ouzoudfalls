@@ -1,0 +1,37 @@
+* {box-sizing:border-box}
+body {margin:0;background:#faf6ee;color:#302520;font:17px/1.75 system-ui,sans-serif;overflow-wrap:anywhere}
+main,footer,header>div {max-width:1040px;margin:auto;padding:1.25rem}
+header,footer {background:#2d241f;color:#fff9eb}
+nav,footer {display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center}
+nav a,footer a {display:inline-flex;align-items:center;min-height:44px}
+a {color:#155952;text-underline-offset:.24em;font-weight:650}
+header a,footer a {color:#ffdab2}
+header a:first-child {margin-inline-end:auto}
+h1,h2,h3 {line-height:1.4;text-wrap:balance}
+h1 {font-size:clamp(2rem,5vw,3.6rem);margin:1.6rem 0 .5rem}
+p {margin:.45rem 0 1rem;max-width:76ch}
+:focus-visible,:target {outline:3px solid #005ec4;outline-offset:3px;box-shadow:0 0 0 6px #fff}
+[id] {scroll-margin:1rem}
+figure {margin:0}
+figcaption {margin-block-end:1rem}
+.chart {overflow-x:auto;border:1px solid #d4c6ab;border-radius:20px;background:#fffdf6}
+.paper {min-width:830px;padding:12px;position:relative;isolation:isolate}
+svg {display:block;width:100%;height:108px}
+.row {display:grid;grid-template-columns:1fr repeat(3,1.35fr);align-items:center;gap:24px;position:relative;padding:9px}
+.row::before {content:"";position:absolute;inset-inline:6% 9%;top:50%;border-top:4px dashed var(--ink);z-index:-1}
+.row a {background:white;border:2px solid var(--ink);border-radius:16px;padding:10px;color:var(--ink);font-size:16px;text-align:center;text-decoration:none;min-height:48px}
+.row a:first-child,.row a:hover,.row a:focus {background:var(--ink);color:white}
+.r1 {--ink:#913f28}
+.r2 {--ink:#246348}
+.r3 {--ink:#16588c}
+.r4 {--ink:#744476}
+.r5 {--ink:#78540b}
+article,section {padding:1.3rem;margin-block:2rem;border-radius:20px;background:#fff;border-inline-start:5px solid var(--ink,#bb8658)}
+article h2 {color:var(--ink)}
+h2 {margin-top:0}
+ol {padding-inline-start:1.55rem}
+li::marker {color:var(--ink);font-weight:bold}
+h3 {font-size:1.1rem;margin-bottom:0}
+details {padding:.8rem 0;border-bottom:1px solid #dbcdbf}
+summary {cursor:pointer;font-weight:bold}
+@media(max-width:420px){main,footer,header>div,article,section{padding:1rem}}

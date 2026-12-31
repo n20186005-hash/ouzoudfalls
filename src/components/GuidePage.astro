@@ -13,6 +13,7 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props as Props;
+const mapTitle = {en:'Ouzoud Waterfalls in five routes', fr:'Les cascades d’Ouzoud en cinq itinéraires', zh:'奥祖德瀑布五条主题路线图', ar:'شلالات أوزود في خمسة مسارات'}[locale];
 
 const g = guides[locale];
 const photoAlt={ar:'الشلالات العليا لأوزود في مايو 2017، تصوير Kasmii؛ منظر تاريخي مقتطع لا يثبت تدفق الماء الحالي',en:'Ouzoud upper cascades in May 2017, photographed by Kasmii; cropped historical view, not evidence of current water flow',fr:'Cascades supérieures d’Ouzoud en mai 2017, photographie de Kasmii ; vue historique recadrée, sans indication du débit actuel',zh:'Kasmii 于2017年5月拍摄的奥祖德上段瀑布；历史照片经过裁切，不代表当前水流'}[locale];
@@ -162,7 +163,7 @@ const altLinks = hreflangAlternates(Astro.site);
       </div>
     </section>
 
-    <section id="topics" class="px-5 pt-10"><div class="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">{topicSlugs.map(slug=><a class="card p-6 font-bold underline" href={pagePath(locale)+'guide/'+slug+'/'}>{topics[slug][locale].h1}</a>)}</div></section>
+    <section id="topics" class="px-5 pt-10"><div class="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">{topicSlugs.map(slug=><a class="card p-6 font-bold underline" href={pagePath(locale)+'guide/'+slug+'/'}>{topics[slug][locale].h1}</a>)}<a class="card p-6 font-bold underline" href={pagePath(locale)+'guide/ouzoud-travel-map/'}>{mapTitle}</a></div></section>
     <section id="about" class="grain py-20 md:py-28">
       <div class="mx-auto max-w-7xl px-5">
         <div class="grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
